@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Checkout | Fake Leaf</title>
+  <script src="gtm-loader.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="checkout">
+  <header id="header"></header>
+  <main>
+    <h1>Checkout</h1>
+    <div id="checkout">
+      <p>No name, address or card needed. Pick a delivery option and place the fake order.</p>
+      <form id="checkout-form">
+        <fieldset>
+          <legend>Delivery</legend>
+          <label><input type="radio" name="shipping" value="standard" checked> Standard, HK$30</label>
+          <label><input type="radio" name="shipping" value="express"> Express, HK$60</label>
+        </fieldset>
+        <p class="price">Total <span id="total"></span></p>
+        <p><button id="place-order">Place fake order</button></p>
+      </form>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <script src="products.js"></script>
+  <script src="shop.js"></script>
+  <script src="debug-panel.js"></script>
+</body>
+</html>
