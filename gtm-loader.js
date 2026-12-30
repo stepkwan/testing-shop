@@ -1,7 +1,7 @@
 // ─────────────────────────────────────────────────────────────
 // STEP 1: put your GTM container ID here. This is the only place.
 // ─────────────────────────────────────────────────────────────
-var GTM_ID = 'GTM-XXXXXXX';
+var GTM_ID = 'GTM-TQVW52HH';
 
 // The dataLayer must exist before anything pushes to it.
 window.dataLayer = window.dataLayer || [];
