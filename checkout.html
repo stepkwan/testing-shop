@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Checkout | Fake Leaf</title>
+  <script src="user-data.js"></script>
   <script src="gtm-loader.js"></script>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -20,6 +21,11 @@
           <label><input type="radio" name="shipping" value="standard" checked> Standard, HK$30</label>
           <label><input type="radio" name="shipping" value="express"> Express, HK$60</label>
         </fieldset>
+        <fieldset>
+          <legend>Test tool</legend>
+          <label><input type="checkbox" id="simulate-sold-out"> Pretend an item sells out before I pay</label>
+        </fieldset>
+        <p id="checkout-message" class="message" role="alert"></p>
         <p class="price">Total <span id="total"></span></p>
         <p><button id="place-order">Place fake order</button></p>
       </form>

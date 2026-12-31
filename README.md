@@ -4,10 +4,10 @@ A small fake shop. No real payments and no personal data. The cart lives in your
 
 ## 1. Put it online with GitHub Pages
 
-1. On GitHub, create a new **public** repository called `fake-shop`.
+1. On GitHub, create a new **public** repository called `testing-shop`.
 2. Choose **uploading an existing file**, drag in everything inside this folder, and commit.
 3. Go to **Settings > Pages**. Under "Deploy from a branch", choose `main` and `/ (root)`, then save.
-4. After a minute or two the shop is at `https://YOUR-USERNAME.github.io/fake-shop/`.
+4. After a minute or two the shop is at `https://YOUR-USERNAME.github.io/testing-shop/`.
 
 ## 2. Connect GTM
 
@@ -41,6 +41,10 @@ You don't need to paste Google's snippet. `gtm-loader.js` already contains it.
 | Cart page | `view_cart` |
 | Checkout page | `begin_checkout` |
 | Thank-you page | `purchase` (once per order) |
+| Log in on the Account page | `login` |
+| Every page, before GTM loads | `login_status`, plus `user_id` when logged in |
+
+Test data: Smoky Black is on sale, Aged Pu-erh is out of stock, Tasting Cup Pair has 2 left, and promo code `TEA10` takes 10% off.
 
 Every event goes through one function, `track()`, at the top of `shop.js`. Start reading there.
 
@@ -52,8 +56,12 @@ Search `shop.js` for `EXERCISE`. Answers are in `ANSWERS.md`.
 2. `remove_from_cart`: click Remove in the cart
 3. `add_shipping_info`: change the delivery option
 4. `newsletter_signup`: submit the footer form
+5. `stock_blocked`: try to add an out-of-stock product
+6. `promo_code`: apply a promo code in the cart
+7. `order_blocked`: an item sells out before payment
+8. `refund`: cancel an order on the thank-you page
 
-After adding each one, add its name to the regex trigger. Number 4 isn't an ecommerce event, so think about whether it belongs in the same tag.
+After adding each one, add its name to the regex trigger. Numbers 4 to 7 aren't GA4 ecommerce events, so think about whether they belong in the same tag.
 
 Things to try without touching the code:
 

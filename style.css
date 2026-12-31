@@ -64,3 +64,14 @@ body:has(#debug[open]) { padding-bottom: calc(38vh + 110px); }
 .rows { max-height: 38vh; overflow: auto; border-top: 1px solid #33463f; }
 .rows details { border-bottom: 1px solid #26362f; }
 .rows pre { margin: 0; padding: 0 20px 14px 36px; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+s { color: #5d706a; font-weight: 400; }
+.tag { display: inline-block; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; background: #f7e3a8; }
+.message { color: #a1260d; font-weight: 600; margin: 8px 0; }
+#coupon-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+#login-form { max-width: 360px; }
+#login-form label { display: block; margin: 12px 0 4px; font-weight: 600; }
+#login-form input { width: 100%; }
+#login-form button { margin-top: 16px; }
+[aria-disabled=true] { background: #5d706a; }
+[hidden] { display: none !important; }

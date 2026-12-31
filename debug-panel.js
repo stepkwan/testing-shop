@@ -42,7 +42,7 @@
     if (window.dataLayer.length === seen) return;
     for (; seen < window.dataLayer.length; seen++) {
       var push = window.dataLayer[seen];
-      var name = push.event || (push.ecommerce === null ? 'clear ecommerce' : 'no event name');
+      var name = push.event || (push.ecommerce === null ? 'clear ecommerce' : (push.login_status ? 'page data' : 'no event name'));
       log.push({ name: name, page: page, text: toText(push) });
     }
     log = log.slice(-60);
